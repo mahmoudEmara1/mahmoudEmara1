@@ -20,6 +20,5 @@ https://drive.google.com/file/d/1mGPQXth1h0kwv0qifX26V6BQpeVAVxua/view
 
 IBM ACE ClodPak for IntegrationEdit
 
-IBM IIBEdit
-IBM
+IBM IIB
 https://www.credly.com/badges/a6337ce6-a089-462b-b305-2062d0b7c3e6?source=linked_in_profile
